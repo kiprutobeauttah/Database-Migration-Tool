@@ -1,0 +1,10 @@
+C:\Users\Administrator\virtual_lab\Database-Migration-Tool\target\debug\deps\ipconfig-9ffdbc659b44a39a.d: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\adapter.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\bindings\mod.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\bindings\win64.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\computer.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\error.rs
+
+C:\Users\Administrator\virtual_lab\Database-Migration-Tool\target\debug\deps\libipconfig-9ffdbc659b44a39a.rmeta: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\adapter.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\bindings\mod.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\bindings\win64.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\computer.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\error.rs
+
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\lib.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\adapter.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\bindings\mod.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\bindings\win64.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\computer.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipconfig-0.3.2\src\error.rs:

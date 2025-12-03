@@ -1,0 +1,8 @@
+C:\Users\Administrator\virtual_lab\Database-Migration-Tool\target\debug\deps\time_core-5b7740e7d864eedb.d: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\convert.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\hint.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\util.rs
+
+C:\Users\Administrator\virtual_lab\Database-Migration-Tool\target\debug\deps\libtime_core-5b7740e7d864eedb.rmeta: C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\lib.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\convert.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\hint.rs C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\util.rs
+
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\lib.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\convert.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\hint.rs:
+C:\Users\Administrator\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\time-core-0.1.6\src\util.rs:

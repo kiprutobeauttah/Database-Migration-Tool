@@ -1,0 +1,3 @@
+-- migrator:up
+
+-- migrator:down
